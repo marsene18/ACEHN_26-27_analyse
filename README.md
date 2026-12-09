@@ -3,7 +3,7 @@ Projet d'analyse de données
 
 # Ex2a – All the Things You Do
 
-1. **Page Web :** Créée:https://marsene18.github.io/ACEHN_26-27_analyse/Ex2a.html
+1. **Page Web  Ex2a:** https://marsene18.github.io/ACEHN_26-27_analyse/Ex2a.html
 2. **Google Form :** Créé.
 3. **Intégration du formulaire :** Réalisée avec le code iframe.
 4. **GitHub Pages :** Activé sur la branche `main`, dossier `/root`.
