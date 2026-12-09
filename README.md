@@ -10,5 +10,7 @@ Projet d'analyse de données
 5. **Réponses :** 3 réponses enregistrées.
 6. **Fichier CSV :** Téléchargé et déposé dans `/data/Ex2a.csv`.
 7. **Formulaire de soumission :** À remplir avec le login GitHub et les liens du formulaire et du fichier CSV.
-https://docs.google.com/forms/d/e/1FAIpQLSd557rNKHTcBdRRSP6kfPzeLC9w042D-YM167fobuET7DtKtQ/viewform?usp=dialog
+-https://docs.google.com/forms/d/e/1FAIpQLSd557rNKHTcBdRRSP6kfPzeLC9w042D-YM167fobuET7DtKtQ/viewform?usp=dialog
+
+-https://github.com/marsene18/ACEHN_26-27_analyse/blob/main/All%20the%20things%20you%20do%20Ex2a.csv
 
