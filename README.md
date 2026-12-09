@@ -10,3 +10,5 @@ Projet d'analyse de données
 5. **Réponses :** 3 réponses enregistrées.
 6. **Fichier CSV :** Téléchargé et déposé dans `/data/Ex2a.csv`.
 7. **Formulaire de soumission :** À remplir avec le login GitHub et les liens du formulaire et du fichier CSV.
+https://docs.google.com/forms/d/e/1FAIpQLSd557rNKHTcBdRRSP6kfPzeLC9w042D-YM167fobuET7DtKtQ/viewform?usp=dialog
+
