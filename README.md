@@ -8,7 +8,7 @@ Projet d'analyse de données
 3. **Intégration du formulaire :** Réalisée avec le code iframe.
 4. **GitHub Pages :** Activé sur la branche `main`, dossier `/root`.
 5. **Réponses :** 3 réponses enregistrées.
-6. **Fichier CSV :** Téléchargé et déposé dans `/data/Ex2a.csv`.
+6. **Fichier CSV :** Téléchargé et déposé dans https://github.com/marsene18/ACEHN_26-27_analyse/tree/main/Data
 7. **Formulaire de soumission :** À remplir avec le login GitHub et les liens du formulaire et du fichier CSV.
 
 https://docs.google.com/forms/d/e/1FAIpQLSd557rNKHTcBdRRSP6kfPzeLC9w042D-YM167fobuET7DtKtQ/viewform?usp=dialog
