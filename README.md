@@ -1,2 +1,12 @@
 # ACEHN_26-27_analyse
 Projet d'analyse de données
+
+# Ex2a – All the Things You Do
+
+1. **Page Web :** Créée (`Ex2a.html`).
+2. **Google Form :** Créé.
+3. **Intégration du formulaire :** Réalisée avec le code iframe.
+4. **GitHub Pages :** Activé sur la branche `main`, dossier `/root`.
+5. **Réponses :** 3 réponses enregistrées.
+6. **Fichier CSV :** Téléchargé et déposé dans `/data/Ex2a.csv`.
+7. **Formulaire de soumission :** À remplir avec le login GitHub et les liens du formulaire et du fichier CSV.
