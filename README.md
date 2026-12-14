@@ -17,37 +17,38 @@ https://github.com/marsene18/ACEHN_26-27_analyse/blob/main/All%20the%20things%20
 
 **Exercice Mermaid**
 
-## Diagramme des réponses – Ex2a : All the Things You Do
+
+## Diagramme des réponses – Ex2a
 
 ```mermaid
 flowchart TD
     A["Ex2a - All the Things You Do"] --> B["3 répondants"]
 
     B --> C["Mar Sene - Étudiant"]
-    B --> D["Fatou Sall - Chargée de communication"]
+    B --> D["Fatou Sall - Communication"]
     B --> E["Moussa Ba - Assistant administratif"]
 
     C --> C1["Domaine : Humanités numériques"]
-    C1 --> C2["Tâches : recherche documentaire, lecture d'articles, rédaction universitaire, analyse de données et présentations"]
+    C1 --> C2["Recherche documentaire, lecture, rédaction et analyse de données"]
     C2 --> C3["Fréquence : plusieurs fois par semaine"]
     C3 --> C4["Perception : nécessaires mais répétitives"]
-    C4 --> C5["Tâches reportées : comptes rendus et classement bibliographique"]
-    C5 --> C6["Plus chronophages : lecture et analyse d'articles scientifiques"]
-    C6 --> C7["Plus difficiles : analyse de données et recherche de sources fiables"]
+    C4 --> C5["Report : comptes rendus et classement bibliographique"]
+    C5 --> C6["Temps : lecture et analyse d'articles"]
+    C6 --> C7["Difficultés : analyse de données et sources fiables"]
 
     D --> D1["Domaine : Communication digitale"]
-    D1 --> D2["Tâches : gestion des réseaux sociaux, création de contenus, publications, statistiques et veille concurrentielle"]
+    D1 --> D2["Réseaux sociaux, création de contenus, publications, statistiques et veille"]
     D2 --> D3["Fréquence : tous les jours"]
     D3 --> D4["Perception : tâches appréciées"]
-    D4 --> D5["Tâches reportées : aucune indication"]
-    D5 --> D6["Plus chronophages : rédaction des rapports statistiques"]
-    D6 --> D7["Plus difficiles : production de visuels et analyse des performances"]
+    D4 --> D5["Report : non renseigné"]
+    D5 --> D6["Temps : rapports statistiques"]
+    D6 --> D7["Difficultés : visuels et analyse des performances"]
 
     E --> E1["Domaine : Administration et gestion"]
-    E1 --> E2["Tâches : courriels, saisie de données, classement, gestion des dossiers et accueil"]
+    E1 --> E2["Courriels, saisie, classement, dossiers et accueil"]
     E2 --> E3["Fréquence : plusieurs fois par semaine"]
     E3 --> E4["Perception : nécessaires mais répétitives"]
-    E4 --> E5["Tâches reportées : classement et archivage des documents"]
-    E5 --> E6["Plus chronophages : traitement des dossiers administratifs"]
-    E6 --> E7["Plus difficiles : vérification des informations et traitement des dossiers complexes"]
+    E4 --> E5["Report : classement et archivage"]
+    E5 --> E6["Temps : traitement des dossiers"]
+    E6 --> E7["Difficultés : vérification et dossiers complexes"]
 ```
